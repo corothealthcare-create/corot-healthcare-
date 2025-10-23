@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COROT HEALTHCARE PVT. LTD.</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {font-family:'Segoe UI',sans-serif; line-height:1.6; color:#222; background:#f5f9f9;}
+    header {
+      background:#009688; color:white; padding:15px 40px;
+      display:flex; justify-content:space-between; align-items:center;
+      box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    }
+    header h1 {font-size:1.4rem;}
+    nav a {color:white; margin-left:20px; text-decoration:none; font-weight:500;}
+    nav a:hover {text-decoration:underline;}
+    .hero {
+      background:linear-gradient(rgba(0,150,136,0.6),rgba(0,150,136,0.6)),url('https://images.unsplash.com/photo-1580281657521-3b1a4a3bde3b?auto=format&fit=crop&w=1350&q=80') center/cover;
+      color:white; text-align:center; padding:120px 20px;
+    }
+    .hero h2 {font-size:2rem; margin-bottom:10px;}
+    .hero p {font-size:1.1rem;}
+    section {padding:60px 20px; max-width:1100px; margin:auto;}
+    h2.section-title {
+      text-align:center; color:#009688; font-size:1.8rem; margin-bottom:20px;
+      position:relative;
+    }
+    h2.section-title::after {
+      content:''; display:block; width:60px; height:3px;
+      background:#009688; margin:10px auto;
+    }
+    .about p {text-align:center; max-width:800px; margin:auto;}
+    .products {display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px;}
+    .product {
+      background:white; border-radius:10px; box-shadow:0 2px 6px rgba(0,0,0,0.1);
+      padding:20px; text-align:center; transition:transform 0.3s;
+    }
+    .product:hover {transform:translateY(-5px);}
+    .product img {width:80px; height:80px; object-fit:contain; margin-bottom:10px;}
+    .why {background:#e0f2f1; border-radius:12px; padding:30px;}
+    .why ul {max-width:700px; margin:auto; list-style:disc; padding-left:40px;}
+    .contact {text-align:center;}
+    .contact p {margin:6px 0;}
+    form {
+      max-width:600px; margin:30px auto; background:white; padding:25px;
+      border-radius:12px; box-shadow:0 2px 6px rgba(0,0,0,0.1);
+    }
+    input, textarea {
+      width:100%; padding:10px; margin:10px 0; border:1px solid #ccc;
+      border-radius:6px; font-size:1rem;
+    }
+    button {
+      background:#009688; color:white; border:none;
+      padding:10px 20px; border-radius:6px; cursor:pointer;
+      transition:background 0.3s;
+    }
+    button:hover {background:#00796b;}
+    footer {
+      background:#004d40; color:white; text-align:center; padding:20px;
+      font-size:0.9rem; margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>COROT HEALTHCARE PVT. LTD.</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#why">Why Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Caring with Innovation</h2>
+    <p>Trusted name in healthcare solutions — blending quality with care.</p>
+  </section>
+
+  <section id="about" class="about">
+    <h2 class="section-title">About Us</h2>
+    <p>
+      COROT HEALTHCARE PVT. LTD. is a progressive healthcare company based in Ahmedabad, Gujarat.
+      We are committed to providing innovative and affordable medical formulations that
+      improve quality of life. With a focus on research, purity, and patient trust,
+      Corot Healthcare strives to redefine wellness through modern science and traditional wisdom.
+    </p>
+  </section>
+
+  <section id="products">
+    <h2 class="section-title">Our Products</h2>
+    <div class="products">
+      <div class="product">
+        <img src="https://cdn-icons-png.flaticon.com/512/2947/2947925.png" alt="">
+        <h3>CORCID-DSR CAP.</h3>
+        <p>Effective relief from acid reflux and gastric disorders.</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn-icons-png.flaticon.com/512/3209/3209265.png" alt="">
+        <h3>CORODRYL SYP.</h3>
+        <p>Soothing cough syrup for quick and safe relief.</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn-icons-png.flaticon.com/512/4320/4320371.png" alt="">
+        <h3>COSARTAN AM</h3>
+        <p>Trusted antihypertensive formula for healthy heart care.</p>
+      </div>
+      <div class="product">
+        <img src="https://cdn-icons-png.flaticon.com/512/4829/4829273.png" alt="">
+        <h3>KABJVATI CHURN</h3>
+        <p>Ayurvedic formula for natural digestive wellness.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="why">
+    <h2 class="section-title">Why Choose Corot Healthcare</h2>
+    <ul>
+      <li>Innovation-driven formulations</li>
+      <li>Quality assurance & GMP certified manufacturing</li>
+      <li>Affordable and reliable healthcare range</li>
+      <li>Experienced leadership & dedicated R&D</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p><strong>Address:</strong> K-302, Sangani Platinum, Narol, Ahmedabad 382405</p>
+    <p><strong>Email:</strong> <a href="mailto:corothealthcare@gmail.com">corothealthcare@gmail.com</a></p>
+
+    <!-- ✅ Contact Form -->
+    <form action="https://formspree.io/f/mkgwjvlj" method="POST">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="_replyto" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+  </section>
+
+  <footer>
+    &copy; 2025 COROT HEALTHCARE PVT. LTD. | All Rights Reserved
+  </footer>
+
+</body>
+</html>
